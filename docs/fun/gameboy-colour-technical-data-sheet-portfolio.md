@@ -1,11 +1,11 @@
 ---
 id: gameboy-colour-technical-data-sheet-portfolio
-title: Gameboy Colour Technical Data Sheet
+title: Gameboy Color Technical Data Sheet
 sidebar_position: 3
 tags: [training]
 ---
 
-# Gameboy Colour Technical Data Sheet
+# Gameboy Color Technical Data Sheet
 
 ## **Overview**
 

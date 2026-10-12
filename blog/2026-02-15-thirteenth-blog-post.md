@@ -1,5 +1,5 @@
 ---
-title: 2026 Year in Review
+title: 2025 Year in Review
 description: Reflecting on what I learned in 2025
 slug: thirteenth-blog-post
 authors: ghosty

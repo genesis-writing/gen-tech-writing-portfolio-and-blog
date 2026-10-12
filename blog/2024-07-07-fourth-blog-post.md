@@ -1,6 +1,6 @@
 ---
 title: MkDocs is Also Pretty Cool
-description: This is my fourth post on Docusaurus.
+description: Building a second version of my portfolio with MkDocs.
 slug: fourth-blog-post
 authors: ghosty
 tags: [learning]

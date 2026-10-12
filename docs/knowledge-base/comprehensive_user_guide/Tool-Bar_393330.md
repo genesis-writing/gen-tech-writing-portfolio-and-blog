@@ -5,7 +5,7 @@ sidebar_position: 1
 tags: [knowledge-base]
 ---
 
-# Tool Bar
+# Toolbar
 
 ## **Purpose**
 
@@ -19,7 +19,7 @@ This guide highlights the available options in the Kap toolbar.
   * **D**: Full-screen capture
   * **E**: Other
 
-![Labelled toolbar](/img/Tool-Bar_393330_images/393363.jpg)
+![Labeled toolbar](/img/Tool-Bar_393330_images/393363.jpg)
 
 ## **Options Overview**
 

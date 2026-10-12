@@ -1,6 +1,6 @@
 ---
 title: Mermaid?
-description: This is my third post on Docusaurus.
+description: Discovering Mermaid diagrams.
 slug: third-blog-post
 authors: ghosty
 tags: [learning]
